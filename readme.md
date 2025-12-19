@@ -56,7 +56,7 @@ git commit -m "msg"
 Example:
 git commit -m "Add Tailwind CSS build file"
 
-7. git push origin main
+7. git push origin main/development/other branches
 
 Use:
 Uploads your commits to GitHub.
@@ -67,15 +67,7 @@ main → branch name
 
 First push creates the branch on GitHub.
 
-8. git brach (Typing mistake)
-
-What happened:
-Git didn’t recognize the command.
-
-Correct command:
-git branch
-
-9. git branch
+8. git branch
 
 Use:
 Lists all local branches.
@@ -86,7 +78,7 @@ development
 * main → currently active branch
 development → another branch
 
-10. git checkout development
+9. git checkout development
 
 Use:
 Switches to another branch.
